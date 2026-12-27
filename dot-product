@@ -1,0 +1,37 @@
+Algorithm Check_Orthogonal
+
+Variables:
+    V1[n][m], V2[n][m] : Real
+    PS : Real
+    i, j, n, m : Integer
+
+Begin
+
+    Read(n)
+    Read(m)
+
+    For i = 1 to n do
+
+        Write("Enter first vector")
+
+        For j = 1 to m do
+            Read(V1[i][j])
+        EndFor
+
+        Write("Enter second vector")
+
+        For j = 1 to m do
+            Read(V2[i][j])
+        EndFor
+
+        PS = Dot_Product(V1[i], V2[i], m)
+
+        If PS = 0 then
+            Write("Vectors are orthogonal")
+        Else
+            Write("Vectors are not orthogonal")
+        EndIf
+
+    EndFor
+
+End
